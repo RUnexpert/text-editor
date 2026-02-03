@@ -1,0 +1,26 @@
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.editor {
+  padding: 10px 20px;
+  min-height: 300px;
+  background-color: rgba(0, 0, 0, 0.184);
+  border-radius: 5px;
+  overflow: auto;
+  outline: 0;
+}
+
+p,
+img,
+h2 {
+  padding: 10px 0;
+}
+
+img {
+  display: block;
+  max-height: 500px;
+  max-width: 100%;
+}
